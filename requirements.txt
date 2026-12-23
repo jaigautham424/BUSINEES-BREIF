@@ -1,0 +1,9 @@
+pandas==3.0.6
+numpy
+matplotlib==3.11.2
+seaborn==0.13.2
+reportlab
+pypdf
+nbformat
+nbconvert
+ipykernel
